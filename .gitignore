@@ -1,0 +1,1 @@
+.env  venv/  __pycache__/  data/  *.pdf  groq.txt  groq_test.py  test_groq_connection.py 
